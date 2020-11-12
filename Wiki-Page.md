@@ -6,3 +6,8 @@ Welcome to the 2020_oss wiki!
 
 `print('hello World!')`
 
+***
+
+[Main Page](https://github.com/kijunkim1234/2020_oss)
+
+[Countributing Guidelines](https://github.com/kijunkim1234/2020_oss)
